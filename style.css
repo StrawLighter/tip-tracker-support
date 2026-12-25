@@ -1,0 +1,17 @@
+:root{color-scheme:light dark;--paper:#f4f8f6;--ink:#142f29;--accent:#06664e;--muted:#47675e;--line:#cadbd4;--mint:#d9f2e8}
+@media(prefers-color-scheme:dark){:root{--paper:#0f1916;--ink:#f2fbf8;--accent:#86eac7;--muted:#b7cec5;--line:#374c46;--mint:#19392f}}
+*{box-sizing:border-box}body{margin:0 auto;padding:0 18px;max-width:816px;background:var(--paper);color:var(--ink);font:1.055rem/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+header,footer,nav,.brand,.action{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:26px 0}header a,.action{text-decoration:none}
+.brand{font-size:1.15rem;font-weight:780;color:var(--ink);letter-spacing:-.045em}.brand svg{width:42px}
+nav{gap:4px;font-size:.94rem;font-weight:600}nav a{padding:10px 13px;border-radius:30px}nav a[aria-current],nav a:hover{background:var(--mint)}
+a{color:var(--accent);overflow-wrap:anywhere;text-underline-offset:.2em}a:focus-visible,summary:focus-visible{outline:3px solid #cf8010;outline-offset:4px}
+.hero{border-radius:30px;padding:clamp(1.5rem,6vw,3.2rem);background:radial-gradient(ellipse at top right,#087860 0%,transparent 65%),#073f34;color:#fff}
+small{font-weight:650;color:#b4f3da}.hero p{max-width:33em;margin:0;color:#e7fff4;font-size:1.1rem}
+h1{font-size:clamp(2.2rem,6.8vw,3.8rem);line-height:1.08;letter-spacing:-.055em;margin:.36em 0}
+.action{display:inline-flex;border-radius:45px;padding:12px 22px;background:#ffce72;color:#102f25;font-size:1rem;font-weight:720;margin-top:24px}
+article{padding:0 clamp(4px,4vw,42px) 28px}h2{font-size:1.45rem;letter-spacing:-.035em;line-height:1.25;margin:34px 0 12px}
+details{border-bottom:1px solid var(--line)}summary{padding:17px 0;cursor:pointer;color:var(--accent);font-weight:640}
+details p{margin:0 0 16px}p{margin:10px 0 18px}li{margin-bottom:10px}ul{padding-left:1.2em}
+.date,footer{font-size:.9rem;color:var(--muted)}.date{margin-top:24px}footer{border-top:1px solid var(--line)}
+@media(max-width:420px){header{padding:18px 0}.brand{font-size:1rem;gap:7px}.brand svg{width:32px}nav a{padding:10px 8px}nav{font-size:.86rem}}
